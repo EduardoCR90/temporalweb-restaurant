@@ -4,8 +4,8 @@ export const restaurantConfig = {
   "contractVersion": 1,
   "restaurantKey": "temporalweb",
   "site": {
-    "url": "https://eduardocr90.github.io/",
-    "base": "/temporalweb-restaurant"
+    "url": "https://www.temporalweb.codecanario.com/",
+    "base": "/"
   },
   "sanity": {
     "projectId": "a24i1f5s",
