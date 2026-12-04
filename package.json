@@ -13,7 +13,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "verify": "node scripts/verify-instance.mjs",
-    "check:build": "node scripts/check-build.mjs"
+    "check:build": "node scripts/check-build.mjs",
+    "template:verify": "npm run verify"
   },
   "dependencies": {
     "@restaurant-platform/astro-template": "file:vendor/restaurant-template",
