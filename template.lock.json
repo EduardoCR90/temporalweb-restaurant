@@ -1,12 +1,12 @@
 {
   "format": 1,
   "repository": "EduardoCR90/restaurant-astro-template",
-  "version": "0.5.0",
-  "commit": "dd00721eb19e19dfddfb50d3e854db65f91e5b0d",
+  "version": "0.5.1",
+  "commit": "844fc0c8fcb5156aebdd40377ba7dcf30dda6eec",
   "files": {
     "LICENSE": "4966282d2e6b42bfb3711020a8cb323d426f3fd79224665a427efbf393e46464",
     "README.md": "bad8283b31ac7b2ccf334015821a69cbab84265b0b9645facd6ddb15e61ce463",
-    "package.json": "119f30faf4fb902d47dd22087fd61c51c895d13f161d32219ee01739d4f9068d",
+    "package.json": "4fd916a8dab87bf2f6fa4ac6eea4c17863db97e8013a7d85657b902ecdff87be",
     "src/components/ContactPage.astro": "fa83a8246b95cfb6960ffc182d1474879859aae472d51555c0f983015cc0a085",
     "src/components/CookieConsent.astro": "5146bfcb4fc713f27aeafa84f242f2f2bc5cc1afd5de8f254e431c42070e1075",
     "src/components/EditorialHeading.astro": "e7b62fb70c2c69d086761068e318e0c27b389a780bff0ca5534e66c34f934560",
@@ -41,7 +41,7 @@
     "src/components/blocks/registry.ts": "49231bc77ad47f5df1835a3510b159ff71685a24e34fe8ef9d81ecded8b4b42b",
     "src/layouts/BaseLayout.astro": "152a28730643e248290cb6944c1a597a4ff7451e9e309781e1a05ad7bebd98d4",
     "src/lib/blocks.ts": "14700f0d0bfd94d57e9c00a3b5cd8a80eafd08caf66187685ed0ee901d9e7434",
-    "src/lib/config.ts": "90594834a42eef9f99f33332749865a0f177b3b064e84f1cb494bba07902345e",
+    "src/lib/config.ts": "481eb7949a9c3eab828092f353cb40e2f0835358289a451283693390a11d3027",
     "src/lib/consent.ts": "b6ce85a3f8b660cb0d0f38a7f243594cfc709d41d4324e6278fc88480b15aa0e",
     "src/lib/content.ts": "7f05ffd6bd12d09a6cfb322269e776ba932f50fe49abb9ad6167b3bd30328446",
     "src/lib/editorial.ts": "cfe721502b1176554147b64c39359c580322f0f165f5fe89eeafd61fc36cb17c",
@@ -53,8 +53,8 @@
     "src/lib/rich-text.ts": "27c6ee17dc2c21fc296d2d536a83bbd6ae82e5e0aa413dfca8d2deff824d878f",
     "src/lib/sanity.server.ts": "aa88fb1f65444ea9f8fab86d4d28a3422a2676459657dce0b5c7bff6ce758692",
     "src/lib/site-index.ts": "eac02084d385acc17d6bc48e6edff4478ef8f291410992561024a980a8982c73",
-    "src/ops/evidence.ts": "169156c10cada38389df154bd850517e6aef72d6631e8e8acaca21f9c34e6896",
-    "src/ops/report-deployment.mjs": "b36a9419f530412de9ff3b6d062a34d038055bbb9179a9898085cad1d0731ed6",
+    "src/ops/evidence.ts": "f4de6eaef35faaa6d3338c4928c8eb56a4c7ebe91d04e46af0a559d5d4ac9963",
+    "src/ops/report-deployment.mjs": "24c49496514bb4b866fb6ff10a61285d2474e93f2c9dd7b9b22d8c56e28fa3db",
     "src/ops/template-evidence.mjs": "8eee8daad5e6c2f978dbf158d579baf4f1fc1ef7f5f7dc7ba4d7b2c5fc5c756c",
     "src/styles/global.css": "c3a7e17dff5c0d2a6f7ec1ea05a4fb8a0ea7d9118e9785b8f270f1b40d989ffa",
     "src/types/allergens.ts": "9213caa82f3396c47840b8c8059774c5f99e636a65b782f8ad1f1b7145068c79",
@@ -66,6 +66,6 @@
     "src/types/restaurant.ts": "7e65211d697a795337719d89613a62df3d7863b6842b053b7aeb9ad1e23d9e4e",
     "src/types/routes.ts": "bfef12a7c14d4bc3d4fe531baa739d7a924e3b8fcf4143f372a7e08fc5891ec8",
     "src/types/visual.ts": "aadadb2f9d6a674a342548d84cd06fbeb96597e4ce08be56d3b0565a1ead52d6",
-    "template.release.json": "fc1a75053591fe2e789489ed108038c5d0cee963b0005d72b99480ead323efd0"
+    "template.release.json": "62574f6edfaf9a66f10faa40132fbcea7ec94c580651b74b019d0fe9a222463e"
   }
 }

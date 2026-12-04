@@ -20,6 +20,7 @@ jobs:
     permissions:
       contents: read
       id-token: write
+      pages: read
     outputs:
       deploy_required: ${{ steps.tracking.outputs.deploy_required }}
     env:
@@ -37,7 +38,13 @@ jobs:
       - name: Report build started
         continue-on-error: true
         run: node scripts/report-deployment.mjs building
+      - name: Read current GitHub Pages domain and path
+        uses: actions/configure-pages@v5
+        id: pages
       - name: Install, validate, build and upload with Astro
+        env:
+          SITE_URL: ${{ format('https://{0}/', steps.pages.outputs.host) }}
+          SITE_BASE: ${{ steps.pages.outputs.base_path || '/' }}
         uses: withastro/action@v6
         with:
           node-version: 22

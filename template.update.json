@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "template_key": "restaurant-editorial",
+  "from_version": "0.5.0",
+  "from_commit": "dd00721eb19e19dfddfb50d3e854db65f91e5b0d",
+  "to_version": "0.5.1",
+  "to_commit": "844fc0c8fcb5156aebdd40377ba7dcf30dda6eec",
+  "source_instance_commit": "0351eb81fc39f4107d6ed4d1f13337fc34a16d64",
+  "distribution_hash": "2bd3393d49774f2572066f7caef80a351bfa761298b65fa395ea5aa82da4743a",
+  "package_lock_hash": "b99a122a9257130053db731a7416a70012679035574e51da69ae955bbe4bb910",
+  "checks": [
+    "template:verify",
+    "check",
+    "test",
+    "build",
+    "check:build"
+  ],
+  "status": "validated-not-deployed"
+}
