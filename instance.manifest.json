@@ -1,0 +1,24 @@
+{
+  "configuration_hash": "9bd1a6b60a2d1a6ea04b1f8180eb07c73a26bb0394352d81d84cbb7e00f6ad38",
+  "deployment": {
+    "provisioning_endpoint": "https://wanrzgumoamryuybmopa.supabase.co/functions/v1/astro-provisioning",
+    "publication_endpoint": "https://wanrzgumoamryuybmopa.supabase.co/functions/v1/publications"
+  },
+  "format": 1,
+  "repository": "EduardoCR90/temporalweb-restaurant",
+  "request_id": "2cabfa9b-8e4b-44fc-ab49-b000879276b7",
+  "sanity": {
+    "dataset": "production",
+    "project_id": "a24i1f5s"
+  },
+  "specification_hash": "030ef14352b3f246407491acafd8a871ae5120964369e30b0493dfcbf5fc35c4",
+  "template": {
+    "configuration_contract": 1,
+    "content_contract": "salitre-v1",
+    "distribution_hash": "4b83a72183f6a03867475ecda80025c690e0e4ccbff49ef52286cb537c54cc12",
+    "source_commit": "dd00721eb19e19dfddfb50d3e854db65f91e5b0d",
+    "template_key": "restaurant-editorial",
+    "version": "0.5.0",
+    "visual_contract": 2
+  }
+}
